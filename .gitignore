@@ -19,7 +19,6 @@ venv/
 *.tfstate.*
 *.tfvars
 *.tfvars.json
-.terraform.lock.hcl
 crash.log
 
 # Editors and OS

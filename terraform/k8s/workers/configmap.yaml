@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: portal-provisioner-config
+  namespace: aws-ai-portal
+data:
+  AWS_REGION: ap-south-1
+  PORTAL_REQUESTS_TABLE: ai-portal-requests
+  SQS_QUEUE_URL: REPLACE_WITH_TERRAFORM_OUTPUT
