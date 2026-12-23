@@ -1,0 +1,5 @@
+const sections = ['Overview', 'AI Services', 'Compute', 'Storage', 'Networking', 'IAM & Security', 'Logging & Monitoring', 'Provisioning History', 'Settings'];
+
+export default function App() {
+  return <main className="shell"><aside><div className="brand">AWS <span>AI Portal</span></div><nav>{sections.map((item, i) => <a className={i === 0 ? 'active' : ''} key={item} href="#">{item}</a>)}</nav></aside><section className="content"><header><div><p className="eyebrow">SELF SERVICE</p><h1>Infrastructure overview</h1></div><span className="badge">Scaffold</span></header><div className="welcome"><p className="eyebrow">WELCOME</p><h2>AI infrastructure, ready when you are.</h2><p>Choose a service to begin preparing a request. Provisioning workflows will be added in later steps.</p><button type="button">Explore services</button></div><div className="cards">{['Amazon Bedrock', 'SageMaker AI', 'Amazon S3', 'DynamoDB'].map((name) => <article key={name}><span className="dot"/><h3>{name}</h3><p>Configuration starter</p></article>)}</div></section></main>;
+}
